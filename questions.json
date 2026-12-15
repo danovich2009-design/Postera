@@ -1,0 +1,37 @@
+[
+  {
+    "type": "clue",
+    "question": "A 1988 anime film set in Neo-Tokyo, featuring a young man named Tetsuo.",
+    "options": ["Akira", "Wildwood", "Michael", "Coyote vs. Acme"],
+    "answer": 0,
+    "image": ""
+  },
+  {
+    "type": "clue",
+    "question": "A stop-motion film from the studio Laika, based on a novel by Colin Meloy.",
+    "options": ["Akira", "Wildwood", "Michael", "Narnia"],
+    "answer": 1,
+    "image": ""
+  },
+  {
+    "type": "actor",
+    "question": "John Cena stars in this movie.",
+    "options": ["Michael", "Akira", "Coyote vs. Acme", "Wildwood"],
+    "answer": 2,
+    "image": ""
+  },
+  {
+    "type": "actor",
+    "question": "Jaafar Jackson plays the lead role in this film.",
+    "options": ["Narnia", "Michael", "Akira", "Wildwood"],
+    "answer": 1,
+    "image": ""
+  },
+  {
+    "type": "actor",
+    "question": "Greta Gerwig directs this adaptation of a book by C. S. Lewis.",
+    "options": ["Wildwood", "Akira", "Michael", "Narnia: The Magician's Nephew"],
+    "answer": 3,
+    "image": ""
+  }
+]
